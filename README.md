@@ -62,7 +62,7 @@ The application is designed to work locally without requiring user accounts, a b
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/al-rezaie/Study-Tracker.git
 ```
 
 ### 2. Navigate to the project directory
@@ -173,7 +173,7 @@ Study Tracker یک برنامه ساده، مینیمال و آفلاین برا
 ### ۱. دریافت پروژه
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/al-rezaie/Study-Tracker.git
 ```
 
 ### ۲. ورود به پوشه پروژه
